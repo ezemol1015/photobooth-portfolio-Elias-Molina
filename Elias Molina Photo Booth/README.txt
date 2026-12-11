@@ -1,1 +1,0 @@
-Open index.html in Chrome. Sample prices and illustrations are placeholders. Contact form is a demo only. To publish, upload the entire folder to a static website host. Replace sample images with your own photos. Validate HTML and CSS before submission.
